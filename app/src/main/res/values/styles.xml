@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="OperationButtonStyle">
+        <item name="android:layout_width">@dimen/button_operation_size</item>
+        <item name="android:layout_height">@dimen/button_operation_size</item>
+        <item name="android:textSize">@dimen/text_button_operation_size</item>
+        <item name="android:textColor">@color/text_button</item>
+        <item name="android:background">@drawable/rounded_button_blue</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="ClearButtonStyle">
+        <item name="android:layout_width">@dimen/button_clear_width</item>
+        <item name="android:layout_height">@dimen/button_clear_height</item>
+        <item name="android:textSize">@dimen/text_button_clear_size</item>
+        <item name="android:textColor">@color/text_button</item>
+        <item name="android:background">@drawable/rounded_button_clear</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="EditTextStyle">
+        <item name="android:layout_width">@dimen/edittext_width</item>
+        <item name="android:layout_height">@dimen/edittext_height</item>
+        <item name="android:textSize">@dimen/text_edittext_size</item>
+        <item name="android:padding">@dimen/padding_medium</item>
+        <item name="android:background">@drawable/edittext_background</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+    </style>
+
+    <style name="ResultTextStyle">
+        <item name="android:layout_width">300dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/text_result_size</item>
+        <item name="android:padding">@dimen/padding_large</item>
+        <item name="android:background">@color/background_result</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TitleStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/text_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_title</item>
+        <item name="android:layout_marginBottom">@dimen/padding_xlarge</item>
+    </style>
+</resources>

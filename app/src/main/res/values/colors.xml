@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="button_operation">#673AB7</color>
+    <color name="button_clear">#F44336</color>
+
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_button">#FFFFFF</color>
+    <color name="text_title">#673AB7</color>
+
+    <color name="background_main">#FFFFFF</color>
+    <color name="background_result">#F5F5F5</color>
+
+    <color name="border_edittext">#673AB7</color>
+</resources>

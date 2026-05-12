@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="calculator_title">Калькулятор</string>
+
+    <string name="hint_number1">Введите первое число</string>
+    <string name="hint_number2">Введите второе число</string>
+
+    <string name="add_operator">+</string>
+    <string name="subtract_operator">-</string>
+    <string name="multiply_operator">×</string>
+    <string name="divide_operator">÷</string>
+
+    <string name="clear_button">Очистить все</string>
+    <string name="result_label">Результат: </string>
+
+    <string name="error_empty_number1">Ошибка: Введите первое число!</string>
+    <string name="error_empty_number2">Ошибка: Введите второе число!</string>
+    <string name="error_division_by_zero">Ошибка: Деление на ноль невозможно!</string>
+    <string name="error_invalid_number">Ошибка: Введите корректные числа!</string>
+
+    <string name="result_format_decimal">Результат: %1$s %2$s %3$s = %4$s</string>
+</resources>
